@@ -18,7 +18,7 @@ A standing VR ride through a future city, with 39 checkpoints, lap times and a r
 
 **How to run**
 1. Download Part 1 and Part 2, and extract both into the same folder.
-2. Open `SensoryOverride/START_SensoryOverride.bat`. The first start joins the game files and takes a little longer.
+2. Open `SensoryOverride/START_SensoryOverride.bat` to ride with the keyboard, or `START_SensoryOverride_VR.bat` with a connected PC VR headset. The first start joins the game files and takes a little longer.
 3. Keep about 11 GB free for the extracted game.
 
 **Keyboard controls:** click the game window, press `E` to get ready and `W` to ride. `A` and `D` steer, `Space` brakes. Hold `R` for one second to return to the last checkpoint.
